@@ -1,4 +1,4 @@
-# vSIGMA Learning Residual Quarantine - 2026-11-30
+# vSIGMA Learning Residual Quarantine - 2026-12-01
 
 ## Summary
 - rows_reviewed: 7
