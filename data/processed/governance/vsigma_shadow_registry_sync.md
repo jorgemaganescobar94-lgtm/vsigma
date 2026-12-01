@@ -1,4 +1,4 @@
-# vSIGMA Shadow Registry Sync - 2026-11-30
+# vSIGMA Shadow Registry Sync - 2026-12-01
 
 ## Summary
 - factory_rows: 0
