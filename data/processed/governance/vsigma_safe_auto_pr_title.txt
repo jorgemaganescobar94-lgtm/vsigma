@@ -1,1 +1,1 @@
-[vSIGMA SAFE PR] 2026-11-30 - MEDIUM reporting/ops improvements
+[vSIGMA SAFE PR] 2026-12-02 - MEDIUM reporting/ops improvements
