@@ -1,7 +1,7 @@
-# vSIGMA Learning Evidence Closer - 2026-12-14
+# vSIGMA Learning Evidence Closer - 2026-12-15
 
 ## Executive Evidence Summary
-- generated_at: 2026-12-14T15:46:34+00:00
+- generated_at: 2026-12-15T20:23:17+00:00
 - executive_status: POST_RESULT_LABELING_REQUIRED
 - close_items: 9
 - severity_counts: P2=6; P3=3
