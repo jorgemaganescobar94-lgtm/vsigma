@@ -1,7 +1,7 @@
-# vSIGMA Data Quality Governor - 2026-12-15
+# vSIGMA Data Quality Governor - 2026-12-16
 
 ## Executive Data Quality Summary
-- generated_at: 2026-12-15T19:42:56+00:00
+- generated_at: 2026-12-16T11:50:20+00:00
 - executive_status: DATA_QUALITY_BLOCKS_MODEL_CHANGE
 - issues: 18
 - severity_counts: P3=14; P1=3; P2=1
