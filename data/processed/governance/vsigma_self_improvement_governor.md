@@ -1,7 +1,7 @@
-# vSIGMA Self-Improvement Governor - 2026-12-16
+# vSIGMA Self-Improvement Governor - 2026-12-17
 
 ## Executive Governor Summary
-- generated_at: 2026-12-16T11:45:44+00:00
+- generated_at: 2026-12-17T05:56:22+00:00
 - executive_status: DATA_QUALITY_BLOCKS_MODEL_CHANGE
 - decisions: 12
 - decision_counts: DATA_QUALITY_FIRST=7; OPERATIONAL_REVIEW_REQUIRED=2; SHADOW_FACTORY_ALLOWED=2; COLLECT_MORE_SAMPLES=1
