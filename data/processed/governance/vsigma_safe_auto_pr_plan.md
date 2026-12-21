@@ -1,7 +1,7 @@
-# [vSIGMA SAFE PR] 2026-12-20 - MEDIUM reporting/ops improvements
+# [vSIGMA SAFE PR] 2026-12-21 - MEDIUM reporting/ops improvements
 
 ## Summary
-- target_date: 2026-12-20
+- target_date: 2026-12-21
 - safe_candidates: 1
 - auto_merge: NO
 - production_change: NO
