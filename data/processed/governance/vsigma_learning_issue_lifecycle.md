@@ -1,7 +1,7 @@
-# vSIGMA Learning Issue Lifecycle - 2026-12-27
+# vSIGMA Learning Issue Lifecycle - 2026-12-28
 
 ## Executive Lifecycle Summary
-- generated_at: 2026-12-27T05:30:31+00:00
+- generated_at: 2026-12-28T06:02:37+00:00
 - open_learning_issues_reviewed: 195
 - lifecycle_status_counts: STALE_CONSOLIDATED_REVIEW=195
 - recommended_action_counts: REVIEW_FOR_MANUAL_CLOSE=195
